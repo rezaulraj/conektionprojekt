@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-arimo: "Arimo", sans-serif;
+}
+
+.cp-root {
+  font-family: var(--font-arimo);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+:focus-visible {
+  outline: 2px solid #1B9BE2;
+  outline-offset: 2px;
+}
